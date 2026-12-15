@@ -832,7 +832,8 @@ void qso_apps::adjust_size() {
 // save settings
 void qso_apps::save_values() {
 	// Get last MMSSTV snooped record
-	apps_data_.at(MMSSTV)->last_snoop = mmsstv_handler_->last_record_num();
+	if (apps_data_.find(MMSSTV) != apps_data_.end())
+		apps_data_.at(MMSSTV)->last_snoop = mmsstv_handler_->last_record_num();
 
     json j;
     
