@@ -274,7 +274,7 @@ bool book::load_data(std::string filename)
 						if (mirror_enabled_ && mirror_dirty_) {
 							status_->misc_status(ST_NOTE, "LOG: Mirror contains QSOs not in log");
 							import_data* mirror_log = new import_data;
-							if (mirror_log->load_data(mirror_filename_, import_data::FILE_UPDATE)) {
+							if (mirror_log->load_data(mirror_filename_, import_data::FILE_IMPORT)) {
 								mirror_log->merge_data();
 								status_->misc_status(ST_OK, "LOG: Data merged from %s", mirror_filename_.c_str());
 								mirror_dirty_ = false;

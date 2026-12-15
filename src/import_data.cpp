@@ -367,7 +367,7 @@ void import_data::update_book() {
 					add_use_data(import_record);
 					cty_data_->update_qso(import_record);
 					spec_data_->validate(import_record, -1);
-					qso_manager_->update_import_qso(import_record);
+					if (qso_manager_) qso_manager_->update_import_qso(import_record);
 				}
 
 				book_->insert_record_at(datum_pos, import_record);
@@ -375,10 +375,10 @@ void import_data::update_book() {
 				last_added_number_ = datum_pos;
 				accept_update();
 			}
+			// Update import progress
+			// Update progress and update views every so often
+			status_->progress(number_to_import_ - size(), book_type());
 		}
-		// Update import progress
-		// Update progress and update views every so often
-		status_->progress(number_to_import_ - size(), book_type());
 		// Allow view updates
 		inhibit_view_update_ = false;
 		// Leaving after completing update so tidy up and select most recent record
