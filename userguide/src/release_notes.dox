@@ -19,7 +19,8 @@
   - Performance changes.
     - None.
   - Bug fixes.
-    - None.
+    - When the mirror copy contains records not yet in the target version, these records
+    were not copied to the target.
 \section rev_3_7_3 Revision 3.7.3
   - Functional changes.
     - Add QTHNickname as a parameter when fetching from eQSL.cc.
