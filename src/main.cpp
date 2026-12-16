@@ -852,7 +852,7 @@ void show_help() {
 		"\t\th=N|hamlib=N\tSet hamlib debug level (default ERRORS)\n"
 		"\t\tk|socket\tPrint socket traffic\n"
 		"\t\tm|mods\tPrint messages when make QSOs dirty or clean\n"
-		"\t\to|override\tOverride automatic development detection\n"
+		"\t\tp|production\tEnable production test mode\n"
 		"\t\tq|quick\tShorten long timeout and polling intervals\n"
 		"\t\tr|rig\tPrint rig diagnostics\n"
 		"\t\ts|status\tCopy status messages to the terminal\n"
