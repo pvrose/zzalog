@@ -1269,6 +1269,7 @@ void print_args(int argc, char** argv) {
 	status_->misc_status(ST_NOTE, message);
 	if (zc_app::debug(DEBUG_SOCKET)) status_->misc_status(ST_NOTE, "ZZALOG: -d k - Displaying socket packets");
 	if (zc_app::debug(DEBUG_MOD_STATUS)) status_->misc_status(ST_NOTE, "ZZALOG: -d m - Displaying QSO dirty status");
+	if (zc_app::debug(DEBUG_TEST_PRODUCT)) status_->misc_status(ST_WARNING, "ZZALOG: -d p - Test production mode");
 	if (zc_app::debug(DEBUG_QUICK)) status_->misc_status(ST_WARNING, "ZZALOG: -d q - Reducing periods of some reguat events");
 	if (zc_app::debug(DEBUG_THREADS)) status_->misc_status(ST_NOTE, "ZZALOG: -d t - Displaying thread debug messages");
     if (zc_app::debug(DEBUG_XMLRPC)) status_->misc_status(ST_NOTE, "ZZALOG: -d x - Displaying XMLRPC requests/responses");
