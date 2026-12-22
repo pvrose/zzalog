@@ -17,6 +17,7 @@
     previous QSOs in Extracted Records panel.
     - Remove reliance on Boost library - uses C++17 features.
     - Include ADIF 3.1.8.
+    - Add United Nations flag.
   - Performance changes.
     - None.
   - Bug fixes.
