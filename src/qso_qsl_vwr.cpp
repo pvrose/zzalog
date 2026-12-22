@@ -679,7 +679,7 @@ void qso_qsl_vwr::set_image() {
 			if (current_qso_) {
 				// Display callsign above a bleached-out version of the country's flag.
 				Fl_RGB_Image* img = load_svg_image(cty_data_->flag_data(current_qso_), qsl_thumb_->w(), 0);
-				img->color_average(FL_BACKGROUND_COLOR, 0.2);
+				if (img)img->color_average(FL_BACKGROUND_COLOR, 0.2);
 				thumb->set_text(current_qso_->item("CALL").c_str(), FL_FOREGROUND_COLOR, img);
 				full->set_text(nullptr, FL_FOREGROUND_COLOR);
 			}
