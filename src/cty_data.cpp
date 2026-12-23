@@ -208,7 +208,7 @@ std::string cty_data::nickname(const record* qso) {
 
 std::string cty_data::flag_data(const record* qso) {
 	parse(qso);
-	if (parse_result_.entity) return parse_result_.entity->flag_data_;
+	if (parse_result_.entity && parse_result_.entity->flag_data_.size()) return parse_result_.entity->flag_data_;
 	return zc_icon(zc_icon_t::ICON_QUERY, FL_RED);
 }
 
