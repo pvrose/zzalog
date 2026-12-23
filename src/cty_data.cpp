@@ -477,7 +477,7 @@ int cty_data::entity(const std::string& nickname) {
 
 std::string cty_data::nickname(int adif_id) {
 	if (data_) {
-		if (data_->entities.find(adif_id) == data_->entities.end()) {
+		if (data_->entities.find(adif_id) != data_->entities.end()) {
 			return data_->entities.at(adif_id)->nickname_;
 		}
 	}
