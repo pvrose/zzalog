@@ -349,7 +349,7 @@ gm3zza_find_hamlib()
 
 
 ## Use shared zzacommon (includes zzaf, zzam, zzad, zzab, zzafb)
-gm3zza_use_zzacommon(COMPONENTS zzaf zzam zzad zzab zzafb zzax GIT_TAG v1.2.8)
+gm3zza_use_zzacommon(COMPONENTS zzaf zzam zzad zzab zzafb zzax GIT_TAG master)
 
 
 ## Add all contest algorithm files to separate list
