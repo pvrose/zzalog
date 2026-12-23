@@ -1,6 +1,6 @@
 /** \page release_notes Revision History
 
-\section rev_3_7_4 Revision 3.7.4 [Unreleased]
+\section rev_3_7_4 Revision 3.7.4
   - Functional changes.
     - Improve usability of scratchpad.
       - Use default navigation and selection keys in Text Edit widget.
@@ -17,7 +17,7 @@
     previous QSOs in Extracted Records panel.
     - Remove reliance on Boost library - uses C++17 features.
     - Include ADIF 3.1.8.
-    - Add United Nations flag.
+    - Add missing flags.
   - Performance changes.
     - None.
   - Bug fixes.
